@@ -20,6 +20,7 @@ concurrency:
 jobs:
   deploy:
     permissions:
+      contents: read     # Needed for downloading artifacts
       pages: write      # to deploy to Pages
       id-token: write   # to verify the deployment originates from an appropriate source
 
