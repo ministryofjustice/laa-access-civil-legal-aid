@@ -92,9 +92,7 @@ markupsafe==3.0.3
 ordered-set==4.1.0
     # via flask-limiter
 packaging==26.0
-    # via
-    #   gunicorn
-    #   limits
+    # via limits
 python-dateutil==2.9.0.post0
     # via -r requirements/source/requirements-base.in
 python-dotenv==1.2.2
