@@ -9,12 +9,13 @@ requests>=2.32.4
 sentry-sdk[flask]>=2.49.0
 flask-babel==4.0.0
 flask-caching
-markdown
+markdown>=3.11.4
 
 # email-validator is required indirectly by Flask-WTF / WTForms for email field validation.
 email-validator
+dnspython>=2.9.2
 
 python-dateutil
-urllib3>=2.6.3
+urllib3>=2.8.0
 Brotli>=1.2.1
 click>=8.3.3
